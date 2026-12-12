@@ -11,12 +11,38 @@ More about Chris Kewl's projects: https://chriskewl.com
 
 | File | What it is |
 |---|---|
-| `st2014-tester.d64` | The original tester disk image as uploaded: `ST2014` (tokenized BASIC, 125 blocks) and `BLITZ COMPILER` |
-| `st2014.bas` | `ST2014` as a plain-text listing (petcat format, 954 lines, lines 14–3826) |
+| `st2014final.d64` | **The full final release.** Boot it with `LOAD"STRIKETERM 2014",8` then `RUN` |
+| `st2014-tester.d64` | The earlier tester disk: `ST2014` (uncompiled BASIC, 125 blocks) and `BLITZ COMPILER` |
+| `st2014.bas` | The tester's `ST2014` as a plain-text listing (petcat format, 954 lines, lines 14–3826) |
 | `Makefile` | Rebuilds `st2014.prg` and `st2014.d64` from `st2014.bas` |
 | `LICENSE` | GNU GPL v3 |
 
-The text listing matches the program on the tester disk line for line.
+The text listing matches the program on the tester disk line for line. The
+final release's main program is the Blitz!-compiled build, so the listing is
+the closest source on hand for it, not an exact match.
+
+## The final release disk
+
+Disk name `STRIKETERM 2014`, ID `ST`, 67 files:
+
+- **Main program:** `STRIKETERM 2014` (Blitz!-compiled, 104 blocks)
+- **Core machine language:** `STRIKE1.ML`, `STRIKE2.ML`, `STRIKE-RTL.ML`
+- **Terminal emulations (`TERM.`):** Standard, ANSI, ANSI-40col, VT102, VT52,
+  with matching `ASC.` translation tables
+- **Fonts (`FONT.`, `FONT80.`, `FONT81.`):** NovaTerm, Nova Wide, ANSI,
+  ANSI Wide, ANSI-40col, VT102+52, VT Wide
+- **File transfer protocols (`PRT.`):** ZModem, YModem Batch, YModem-G,
+  XModem-CRC, XModem-1K, XModem-1K-G, Punter, Multi-Punter, Kermit,
+  WXModem Recv
+- **Modem:** Hayes Fast
+- **RAM expansion (`RAM.`):** Internal, Alt-Internal, VDC+Internal,
+  VDC+Alt-Int, REU, BBG-GeoRAM, RAMLink, RAMDrive; plus `REU-RETROSURF`
+- **80-column drivers (`80COL.`):** Default, Fast-REU, VDC (25, 28, 43 and
+  50 lines)
+- **Serial drivers (`SERIAL.`):** WinVICE, SwiftLink, Turbo232, Swift-DF,
+  Swift-D7, T232-DF, HART, Comet, User Port, UP9600, RetroSurf
+- **Clock (`TIME.`):** Manual, CMD Drive, CMD Mouse, BBRTC Port 1,
+  BBRTC Port 2
 
 ## Building
 
@@ -30,9 +56,9 @@ This writes `st2014.prg` and a fresh `st2014.d64`.
 
 ## Notes
 
-- At startup `ST2014` loads two machine-language parts, `strike1.ml` and
-  `strike2.ml`, from the boot drive. They are not on the tester disk and are
-  not in this repository yet.
+- At startup the program loads `strike1.ml` and `strike2.ml` from the boot
+  drive. They aren't on the tester disk, so to run a build made from
+  `st2014.bas`, copy them over from `st2014final.d64`.
 
 ## Credits
 
