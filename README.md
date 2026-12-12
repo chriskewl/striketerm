@@ -60,6 +60,24 @@ This writes `st2014.prg` and a fresh `st2014.d64`.
   drive. They aren't on the tester disk, so to run a build made from
   `st2014.bas`, copy them over from `st2014final.d64`.
 
+## History
+
+- **Novaterm** by Nick Rossi (1989-1997; last version 9.6c), one of the best
+  known C64 terminal programs. Novaterm 10r2 was later finished by Errol
+  Smith with Nick Rossi's blessing.
+- **Striketerm 2013** by Alwyz (of Afterlife, Scene World Magazine and
+  Underground Domain Inc.), released 9 December 2012
+  ([CSDb](https://csdb.dk/release/?id=113492)), also known as the
+  "Novaterm 9.6c Hack": "a streamlined hack of Novaterm for the modern day
+  C-64", compatible with Novaterm 9.6 modules.
+- **Striketerm 2014** by Alwyz: the version archived here.
+- **StrikeTerm Ultimate** by Chris Kewl: new code for the C64 Ultimate,
+  using Striketerm 2014 as its spec
+  ([chriskewl/striketerm-ultimate](https://github.com/chriskewl/striketerm-ultimate)).
+
+Striketerm is built on Novaterm's code, and Novaterm was commercial
+software, so the GPL notice in this repository may not cover all of it.
+
 ## Credits
 
 - Text listing and Makefile: Daniel Schwen
