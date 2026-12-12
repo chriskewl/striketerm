@@ -11,6 +11,7 @@ More about Chris Kewl's projects: https://chriskewl.com
 
 | File | What it is |
 |---|---|
+| `novaterm/nt10r2.d64` | Novaterm 10r2 (disk image dated 29 November 2001), the last Novaterm: its own TCP/IP stack (SLIP, PPP, DNS), telnet, a shell, e-mail and the terminal, as separate modules |
 | `st2013final.d64` | Striketerm 2013, the earlier release (disk name `BUGFIXED 03/13`). Its 65 modules are byte-for-byte the same as 2014's; it differs in the main program (`STRIKETERM2013`), a `STRIKEDATA` config file with its phone book, and three small test capture files |
 | `st2014final.d64` | **The full final release.** Boot it with `LOAD"STRIKETERM 2014",8` then `RUN` |
 | `st2014-tester.d64` | The earlier tester disk: `ST2014` (uncompiled BASIC, 125 blocks) and `BLITZ COMPILER` |
@@ -64,8 +65,10 @@ This writes `st2014.prg` and a fresh `st2014.d64`.
 ## History
 
 - **Novaterm** by Nick Rossi (1989-1997; last version 9.6c), one of the best
-  known C64 terminal programs. Novaterm 10r2 was later finished by Errol
-  Smith with Nick Rossi's blessing.
+  known C64 terminal programs. Version 10 took it onto the Internet, with a
+  TCP/IP stack, telnet and e-mail on the C64 itself; Novaterm 10r2 was
+  finished by Errol Smith with Nick Rossi's blessing (archived here in
+  `novaterm/`).
 - **Striketerm 2013** by Alwyz (of Afterlife, Scene World Magazine and
   Underground Domain Inc.), released 9 December 2012
   ([CSDb](https://csdb.dk/release/?id=113492)), also known as the
