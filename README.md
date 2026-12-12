@@ -23,7 +23,7 @@ the closest source on hand for it, not an exact match.
 
 ## The final release disk
 
-Disk name `STRIKETERM 2014`, ID `ST`, 67 files:
+Disk name `STRIKETERM 2014`, ID `ST`, 66 files:
 
 - **Main program:** `STRIKETERM 2014` (Blitz!-compiled, 104 blocks)
 - **Core machine language:** `STRIKE1.ML`, `STRIKE2.ML`, `STRIKE-RTL.ML`
