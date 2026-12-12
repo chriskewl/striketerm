@@ -11,6 +11,7 @@ More about Chris Kewl's projects: https://chriskewl.com
 
 | File | What it is |
 |---|---|
+| `st2013final.d64` | Striketerm 2013, the earlier release (disk name `BUGFIXED 03/13`). Its 65 modules are byte-for-byte the same as 2014's; it differs in the main program (`STRIKETERM2013`), a `STRIKEDATA` config file with its phone book, and three small test capture files |
 | `st2014final.d64` | **The full final release.** Boot it with `LOAD"STRIKETERM 2014",8` then `RUN` |
 | `st2014-tester.d64` | The earlier tester disk: `ST2014` (uncompiled BASIC, 125 blocks) and `BLITZ COMPILER` |
 | `st2014.bas` | The tester's `ST2014` as a plain-text listing (petcat format, 954 lines, lines 14–3826) |
@@ -70,13 +71,15 @@ This writes `st2014.prg` and a fresh `st2014.d64`.
   ([CSDb](https://csdb.dk/release/?id=113492)), also known as the
   "Novaterm 9.6c Hack": "a streamlined hack of Novaterm for the modern day
   C-64", compatible with Novaterm 9.6 modules.
-- **Striketerm 2014** by Alwyz: the version archived here.
+- **Striketerm 2014** by Alwyz: the final version (both are archived here).
 - **StrikeTerm Ultimate** by Chris Kewl: new code for the C64 Ultimate,
   using Striketerm 2014 as its spec
   ([chriskewl/striketerm-ultimate](https://github.com/chriskewl/striketerm-ultimate)).
 
-Striketerm is built on Novaterm's code, and Novaterm was commercial
-software, so the GPL notice in this repository may not cover all of it.
+Novaterm was sold commercially in the 1990s; Nick Rossi later made it free,
+which is what made Striketerm possible. Free to use and share is not the
+same as the GPL, though, so the GPL notice in this repository may not cover
+the Novaterm code Striketerm is built on.
 
 ## Credits
 
